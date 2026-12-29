@@ -5,7 +5,7 @@
    ========================================================= */
 
 // 쇼핑몰 기본 설정
-const SHOP = { name: "이내이내", signupPoint: 3000, slideSeconds: 6 };
+const SHOP = { name: "이내이내", homeTitle: "이내이내 | 감성 소품 쇼핑몰", signupPoint: 3000, slideSeconds: 6 };
 
 // 상품 분류
 const CATEGORIES = [
@@ -516,7 +516,7 @@ function route() {
 
   $$(".view").forEach((section) => { section.hidden = section.dataset.view !== view; });
   drawHeader(name === "shop" ? params.get("category") || "" : null);
-  document.title = title ? `${title} | ${SHOP.name}` : SHOP.name;
+  document.title = title ? `${title} | ${SHOP.name}` : SHOP.homeTitle;
   toggleSearch(false);
   startSlides();
   window.scrollTo(0, 0);
